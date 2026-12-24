@@ -1,0 +1,4 @@
+python-telegram-bot>=22,<23
+# Left unpinned on purpose: YouTube changes often and old yt-dlp releases stop working.
+# The [default] extra includes yt-dlp-ejs, needed alongside Deno.
+yt-dlp[default]
